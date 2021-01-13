@@ -1,5 +1,5 @@
 
-![](https://i.imgur.com/GRDx1S9.png)
+![](https://i.imgur.com/GRDx1S9.png =250x)
 
 _Template Block_
 
