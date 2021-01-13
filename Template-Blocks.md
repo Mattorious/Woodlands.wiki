@@ -1,6 +1,8 @@
 
 ![](https://i.imgur.com/GRDx1S9.png)
 
+***
+
 _Template Block_
 
 Each template block is a landscape piece created with the following settings
