@@ -1,7 +1,11 @@
-Each template block is a landscape piece created with the following settings.
+
+![](https://i.imgur.com/GRDx1S9.png)
+
+_Template Block_
 
 ![](https://i.imgur.com/LQ7HIcN.png)
 
+Each template block is a landscape piece created with the following settings
 **Creation Restrictions**
 
 If two blocks are next to each other in a random orientation, they should always to connect cleanly. To facilitate this, there are restrictions for block creation:
