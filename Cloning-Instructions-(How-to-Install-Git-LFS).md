@@ -1,4 +1,4 @@
-# Cloning instructions
+# Cloning Instructions
 
 1. Install: https://git-lfs.github.com/
 1. Search in windows for "Git Bash" and open it
